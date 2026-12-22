@@ -23,7 +23,7 @@ export const SITE_INFO = {
   whatsappUrl: whatsappLink,
   location: 'Based in Muscat, Oman · Working with clients across Oman, the UAE and the GCC',
   linkedinUrl: 'https://www.linkedin.com/in/aliya-almas/',
-  githubUrl: 'https://github.com/', // TODO: Replace with your GitHub profile URL
+  githubUrl: 'https://github.com/aliyalmas',
   cvUrl: '/Aliya-Almas-CV.pdf',
   navLinks: [
     { label: 'Work', href: '#work' },
@@ -301,7 +301,7 @@ export const PROJECTS_DATA = {
   headingItalic: 'case studies',
   headingAfter: '',
   liveDemoLabel: 'Live demo',
-  codeLabel: 'Code',
+  codeLabel: 'GitHub Repo',
   items: [
     // Leave liveUrl or codeUrl empty ('') to hide that button until its link is ready.
     {
@@ -314,7 +314,7 @@ export const PROJECTS_DATA = {
       imageAlt: 'Screenshot of Task Management App',
       tags: ['React', 'Node.js', 'Express', 'MongoDB'],
       liveUrl: '', // TODO: Add deployed demo URL
-      codeUrl: '', // TODO: Add GitHub repo URL
+      codeUrl: 'https://github.com/aliyalmas/Zidio_Task_Management',
     },
     {
       id: 'beautyverse',
@@ -326,7 +326,7 @@ export const PROJECTS_DATA = {
       imageAlt: 'Screenshot of BeautyVerse AI skincare platform',
       tags: ['React', 'Python', 'FastAPI', 'ML'],
       liveUrl: '', // TODO: Add deployed demo URL
-      codeUrl: '', // TODO: Add forked GitHub repo URL
+      codeUrl: 'https://github.com/anjubhargavi1224/Beauty_Verse',
     },
     {
       id: 'ipl-analysis',
@@ -334,11 +334,11 @@ export const PROJECTS_DATA = {
       placeholderIcon: 'BarChart3',
       description:
         'Exploratory analysis of IPL ball-by-ball data to find player, team and match trends.',
-      image: '', // TODO: Add chart screenshot in public/projects/
-      imageAlt: 'Charts from IPL Performance Analysis',
+      image: '/projects/ipl-analysis.png',
+      imageAlt: 'IPL Purple Cap Winners - Highest Wicket Takers per Season chart',
       tags: ['Python', 'Pandas', 'Matplotlib', 'Seaborn'],
       liveUrl: '',
-      codeUrl: '', // TODO: Add GitHub repo URL
+      codeUrl: 'https://github.com/aliyalmas/Cricket-IPL-Data-Analysis',
     },
     // Add Dubai demo business websites here once built:
     // {

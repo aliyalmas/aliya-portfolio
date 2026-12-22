@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import {
   ExternalLink,
-  Code2,
+  Github,
   CheckSquare,
   Sparkles,
   BarChart3,
@@ -118,7 +118,7 @@ export default function Projects() {
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-2 rounded-full border border-[#E6DCCF] bg-[#FAF6F0] px-5 py-2.5 text-sm font-medium text-[#2E2620] transition-colors hover:border-[#6B7F5E] hover:text-[#6B7F5E]"
                           >
-                            <Code2 className="h-4 w-4" aria-hidden="true" />
+                            <Github className="h-4 w-4" aria-hidden="true" />
                             {PROJECTS_DATA.codeLabel}
                           </a>
                         )}
